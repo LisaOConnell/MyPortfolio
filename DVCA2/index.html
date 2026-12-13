@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lisa O'Connell Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <!-- Custom Stylesheet -->
+  <link href="css/styles.css" rel="stylesheet" type="text/css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbar-main" data-bs-smooth-scroll="true" tabindex="0">
+
+  <!-- Navbar -->
+  <nav id="navbar-main" class="text-center fixed-top py-2">
+    <button id="menuBtn" class="btn d-lg-none mb-2" data-bs-toggle="collapse" data-bs-target="#menu"
+      aria-controls="menu" aria-expanded="false">☰ Menu</button>
+
+    <div class="collapse d-lg-inline-block" id="menu">
+      <div id="slider">
+        <div id="blob"></div>
+        <ul class="nav flex-nowrap">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#aboutMe">About Me</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cv">CV</a></li>
+          <li class="nav-item"><a class="nav-link" href="#achievements">Achievements</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contactMe">Contact Me</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Section 1: Hero -->
+    <section id="home" class="topics">
+      <div class="container w-100">
+        <div class="row align-items-center g-5 text-center text-lg-start">
+          <div class="col-lg-5 text-center">
+            <img src="images/self.png" alt="Lisa O'Connell" class="rounded-circle hero-float">
+          </div>
+          <div class="col-lg-7">
+            <h1 class="display-3 fw-bold">Hi. I'm <i>Lisa.</i></h1>
+            <p class="fs-3">I am a... <span id="typed" class="fw-bold"></span>|</p>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: About Me -->
+    <section id="aboutMe" class="topics">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>Welcome to my portfolio! I am a final year Computing student specialising in Artificial Intelligence &
+          Machine
+          Learning.</p>
+        <p>Before I began my studies, I spent over 10 years working in the animal care sector. 5 of those years I was a
+          senior animal
+          carer, educator and assistant supervisor at the Dublin Society for the Prevention of Cruelty to Animals, I
+          spent
+          a further 5 years learning and caring for exotic species, such as snakes, frogs and tarantulas.
+          <br><br>
+          I dedicate some of my free time to dog training as a hobby. I have always said... if you suddenly don't see me
+          for
+          a few years,
+          turn on your TV and I might be competing in agility at Crufts!
+        </p>
+
+        <div class="polaroids">
+          <figure class="polaroid" tabindex="0">
+            <img src="images/image1.jpg" alt="Lisa at work, photo 1">
+            <figcaption>Enrichment with Meerkats.</figcaption>
+          </figure>
+          <figure class="polaroid" tabindex="0">
+            <img src="images/image3.jpg" alt="Lisa at work, photo 3">
+            <figcaption>Cosmo: My Novice Trick Dog I trained.</figcaption>
+          </figure>
+          <figure class="polaroid full" tabindex="0">
+            <img src="images/image2.jpg" alt="Lisa at work, photo 2">
+            <figcaption>At work!</figcaption>
+          </figure>
+        </div><br><br>
+
+        <p>During this time, I always loved working with computers, I often found myself digging into a technical
+          problem in
+          the workplace or trying to figure out ways to make processes easier for my colleagues. It felt like a natural
+          progression to pursue a career in technology, so I decided to go back to college as a mature student and study
+          Computing. I am now in
+          my final year of my degree and I am looking forward to starting my career in a completely different industry.
+          <br><br>
+          While I am studying machine learning & AI, I have a huge interest in data privacy and protection. For my
+          internship at SAP, I worked as a Product Support Engineer, where navigating compliance, security and sensitive
+          data firsthand showed me how trust is so important in the tech industry.
+          <br><br>
+          I also worked on a project to build a "Spotify Wrapped"-style application around employee data during my
+          internship. I received extensive exposure around UX/UI design by one of their lead developers. This project
+          additionally highlighted me to think carefully about data exposure, boundaries and what type of data should be
+          surfaced or kept private.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 3: Education -->
+    <section id="education" class="topics">
+      <div class="container">
+        <h2>BSc in Computing AI & Machine Learning in TU Dublin</h2>
+        <p>A selection of my favourite modules</p>
+
+        <div class="row g-4 text-start">
+          <div class="col-md-6">
+            <div class="module-card">
+              <h3>AI & Data</h3>
+              <ul>
+                <li>AI: Theory to Practice <span class="grade">A1</span></li>
+                <li>Advanced Database Technologies <span class="grade">B+</span></li>
+                <li>Big Data Technologies <span class="grade">B1</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="module-card">
+              <h3>Software Engineering</h3>
+              <ul>
+                <li>Software Development 1 <span class="grade">A</span></li>
+                <li>Software Development 2 <span class="grade">B+</span></li>
+                <li>Software Development 3 <span class="grade">B+</span></li>
+                <li>Object Oriented Systems Analysis <span class="grade">A</span></li>
+                <li>Software Quality & Assurance <span class="grade">B+</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="module-card">
+              <h3>Systems & Networks</h3>
+              <ul>
+                <li>Operating Systems <span class="grade">A</span></li>
+                <li>Network Fundamentals <span class="grade">B+</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="module-card">
+              <h3>Design & Business</h3>
+              <ul>
+                <li>Visual Design & User Experience <span class="grade">A</span></li>
+                <li>Digital Transformation <span class="grade">A1</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- Section 4: Projects -->
+<section id="projects" class="topics">
+  <div class="container">
+    <h2>Projects</h2>
+    <div class="row g-4 text-start">
+
+      <div class="col-lg-4">
+        <div class="card project-card h-100">
+          <div class="project-img"><img src="images/bookwebsite.png" class="project-img" alt="Short description of what the graph shows"></div>
+          <div class="card-body">
+            <h3 class="card-title h5">eCommerce Bookstore</h3>
+            <p class="card-text">An online bookstore built in a team of two. I led the debugging and backend development.</p>
+            <p class="small mb-0">Python · Django · Bootstrap · SQLite</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="card project-card h-100">
+          <div class="project-img"><img src="images/gymwebsite.png" class="project-img" alt="Short description of what the graph shows"></div>
+          <div class="card-body">
+            <h3 class="card-title h5">Gym Management System</h3>
+            <p class="card-text">I built customer accounts and session booking. I led the front-end styling and UX.</p>
+            <p class="small mb-0">Python · Django · Bootstrap · SQLite</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="card project-card h-100">
+          <div id="mlSlides" class="carousel slide carousel-dark">
+            <div class="carousel-inner">
+              <div class="carousel-item active"><img src="images/AI1.png" class="project-img" alt="Short description of what the graph shows"></div>
+              <div class="carousel-item"><img src="images/AI2.png" class="project-img" alt="Short description of what the graph shows"></div>
+              <div class="carousel-item"><img src="images/AI3.png" class="project-img" alt="Short description of what the graph shows"></div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#mlSlides" data-bs-slide="prev" aria-label="Previous graph">
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#mlSlides" data-bs-slide="next" aria-label="Next graph">
+              <span class="carousel-control-next-icon"></span>
+            </button>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title h5">Machine Learning Project on Tobacco Consumption</h3>
+            <p class="card-text">I worked with a dataset of tobacco consumption habits to build a predictive model with the view of understanding the factors that influence consumption patterns.</p>
+            <p class="small mb-0">Python · Jupyter Notebook</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- Section 5: CV / Experience -->
+    <section id="cv" class="topics">
+      <div class="container">
+        <h2>CV & Experience</h2>
+        <p class="text-center small">Click on a role to read more.</p>
+        <div class="timeline">
+
+          <details class="job" open>
+            <summary><strong>Product Support Intern (SuccessFactors)</strong><br>SAP, Dublin · Feb 2026 - Aug 2026
+            </summary>
+            <ul>
+              <li>Received dedicated technical mentorship in the Time Sheet module, covering time recording, approval
+                workflows
+                and evaluation rules</li>
+              <li>Diagnose and resolve technical issues, analysing system behaviour and configurations</li>
+              <li>Manage a queue of customer incidents, consistently meeting SLAs</li>
+              <li>Contributed to internal knowledge base articles</li>
+            </ul>
+          </details>
+
+          <details class="job">
+            <summary><strong>Social Media Manager & Assistant Manager</strong><br>Shauna's Pet Shop, Dublin · Aug 2019 -
+              Mar 2025
+            </summary>
+            <ul>
+              <li>Promoted to manage daily operations, handle complaints, resolve conflicts and supervise task
+                allocation</li>
+              <li>Maintained the e-commerce catalogue and updated the website design</li>
+              <li>Managed social media and daily customer queries</li>
+            </ul>
+          </details>
+
+          <details class="job">
+            <summary><strong>Dell Aspire Scholars Program</strong><br>Dell Technologies · Oct 2024 - Mar 2025</summary>
+            <ul>
+              <li>Selected for a competitive six-month mentorship and career development programme</li>
+              <li>Took part in coaching, networking and skill-building with a mentor</li>
+            </ul>
+          </details>
+
+          <details class="job">
+            <summary><strong>Future Females in Tech</strong><br>Workday · Aug 2025</summary>
+            <ul>
+              <li>Work shadowing in cyber security and software development</li>
+            </ul>
+          </details>
+
+          <details class="job">
+            <summary><strong>Senior Animal Carer & Dog Trainer</strong><br>DSPCA, Dublin · Dec 2014 - Jun 2019</summary>
+            <ul>
+              <li>Cared for animals in a welfare setting as a senior member of the team</li>
+              <li>Trained dogs in the organisation's care</li>
+              <li>Worked as an educator and assistant supervisor</li>
+            </ul>
+          </details>
+
+        </div>
+        <div class="text-center mt-4">
+          <a href="images/LisaOConnell-2026.pdf" class="btn btn-lg hero-btn" target="_blank" rel="noopener">
+            <i class="bi bi-download me-2"></i>Download my CV
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Achievements -->
+    <section id="achievements" class="topics">
+      <div class="container">
+        <h2>Skills & Achievements</h2>
+
+        <div class="row g-4 text-center my-4">
+          <div class="col-md-6 col-lg-3">
+            <h3 class="h5">SAP Fast Track Nomination</h3>
+            <p>Nominated by my manager for the programme for high-performing interns</p>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <h3 class="h5">SAP InnoJam Ireland</h3>
+            <p>Winning team for Ireland and European regional semi-finalist</p>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <h3 class="h5">On the Radio</h3>
+            <p>Chosen to speak on 98FM for Shauna's Pet Shop</p>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <h3 class="h5">Class Representative</h3>
+            <p>Elected in first year at TU Dublin</p>
+          </div>
+        </div>
+
+        <dl class="row skills text-start">
+          <dt class="col-md-3">AI & Data</dt>
+          <dd class="col-md-9">Python, data analysis, predictive modelling, machine learning</dd>
+
+          <dt class="col-md-3">Development</dt>
+          <dd class="col-md-9">Java, Django, Bootstrap, Oracle SQL, SQLite</dd>
+
+          <dt class="col-md-3">Systems & Testing</dt>
+          <dd class="col-md-9">Networking, cyber security, UML, software QA, debugging</dd>
+
+          <dt class="col-md-3">Tools</dt>
+          <dd class="col-md-9">Git/GitHub, Jupyter Notebook, ServiceNow, VS Code, PyCharm, IntelliJ</dd>
+        </dl>
+      </div>
+    </section>
+<!-- Contact Section -->
+<section id="contactMe" class="topics">
+  <div class="container text-center">
+    <h2>Say Hello!</h2>
+    <p class="fs-5 mb-4">Got a role, a project or a dog who won't sit?
+      <br>I'd love to hear from you!</p>
+
+    <button type="button" class="envelope" data-bs-toggle="modal" data-bs-target="#contactModal">
+      <span class="seal" aria-hidden="true">🐾</span>
+      <span class="envelope-label">Open to contact me</span>
+    </button>
+  </div>
+</section>
+</main>
+
+<!-- Contact Modal -->
+<div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content text-center">
+      <div class="modal-header">
+        <h2 class="modal-title h5" id="contactModalLabel">Contact Me</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p><i class="bi bi-envelope-fill me-2"></i><a href="mailto:x00216262@mytudublin.ie">x00216262@mytudublin.ie</a>
+        </p>
+        <p class="mb-0"><i class="bi bi-linkedin me-2"></i><a href="https://www.linkedin.com/in/lisamoc/"
+            target="_blank" rel="noopener noreferrer">lisamoc</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <footer class="site-footer">
+      <p>
+        <a href="mailto:x00216262@mytudublin.ie" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+        <a href="https://www.linkedin.com/in/lisamoc/" target="_blank" rel="noopener noreferrer"
+          aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      </p>
+      <p class="mb-0">&copy; 2026 Lisa O'Connell 🐾</p>
+    </footer>
+
+    <!-- Down arrow and back to top -->
+    <button id="scrollArrow" class="scroll-arrow" aria-label="Next section">
+      <i class="bi bi-chevron-down"></i>
+    </button>
+    <button id="topBtn" class="scroll-arrow" aria-label="Back to top" hidden>
+      <i class="bi bi-chevron-double-up"></i>
+    </button>
+    <!--- Bootstrap JS --->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <!--- Custom JavaScript --->
+    <script src="scripts/myScripts.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lisa O'Connell - CA2 Submission Deliverables</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      line-height: 1.5;
+    }
+
+    h1,
+    h2 {
+      color: #880D1E;
+    }
+
+    a {
+      color: #880D1E;
+    }
+
+    img {
+      max-width: 500px;
+      width: 100%;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Data Visualisation CA2 - Submission Summary</h1>
+  <p><strong>Student Name:</strong> Lisa O'Connell - X00216262</p>
+
+  <h2>Live Hosted Website URL</h2>
+  <p>My website is deployed and accessible at:</p>
+  <p><a href="https://yourusername.github.io/your-repo-name/"
+      target="_blank">https://yourusername.github.io/your-repo-name/</a></p>
+
+  <h2>Design & Colour Palette</h2>
+  <p>I designed the portfolio website to lean into soft pastels and clouds, partly because I enjoy the aesthetic and partly because I wanted the website to feel light and not ridged or heavy. Many tech portfolios can have a corporate feel to them, and I wanted my own to show a bit of personality and more energy.
+    <br><br>
+    For high legibility, contrast, and visual appeal, I used a colour palette from:
+    <a href="https://coolors.co/" target="_blank">Coolors.co</a>. I chose this colour scheme to reflect what I would want my personal brand to look like and to ensure that the website is visually engaging while maintaining accessibility standards.
+  </p>
+  <img src="images/colourpalette.png" alt="Colour palette swatch">
+  <ul>
+    <li>#880D1E (Primary Red)</li>
+    <li>#DD2D4A (Secondary Red)</li>
+    <li>#F26A8D (Pink)</li>
+    <li>#F49CBB (Light Pink)</li>
+    <li>#CBEEF3 (Light Blue)</li>
+  </ul>
+
+  <p>I then added the following two colours to limit the harshness of using a pure white background:</p>
+  <img src="images/colour2.png" alt="Colour palette swatch">
+  <ul>
+    <li>#fde3ec</li>
+    <li>#fffdf7</li>
+  </ul>
+
+<h2>Bootstrap Components &amp; Layout Features Used</h2>
+<ul>
+  <li><strong>Nav:</strong> Fixed-top navigation (<code>fixed-top</code>, <code>nav</code>, <code>nav-item</code>,
+    <code>nav-link</code>) with custom styling.</li>
+  <li><strong>Collapsing Nav Bar:</strong> A Menu button that shows and hides the links on smaller screens.</li>
+  <li><strong>ScrollSpy:</strong> Highlights the current section in the navigation across 7 sections, with smooth
+    scrolling.</li>
+  <li><strong>Grid system:</strong> <code>container</code>, <code>row</code> and <code>col</code> layouts for the
+    hero, education, projects, achievements and skills.</li>
+  <li><strong>Cards:</strong> Three responsive cards showcasing my projects (<code>card</code>, <code>card-body</code>,
+    <code>card-title</code>).</li>
+  <li><strong>Carousel:</strong> A slideshow of graphs from my machine learning project, with previous and next
+    controls.</li>
+  <li><strong>Modal:</strong> A pop-up, opened by clicking the 'envelope' design.</li>
+  <li><strong>Buttons:</strong> <code>btn</code>, <code>btn-lg</code> and <code>btn-close</code>.</li>
+  <li><strong>Responsive Design:</strong> Display and font-size classes, spacing, alignment, responsive display.</li>
+  <li><strong>Bootstrap Icons (separate library):</strong> Icons for contact links, the CV button and the arrow buttons.
+  </li>
+</ul>
+<p>I made the site responsive using Bootstrap's grid system and collapsible menu, along with custom flexbox layouts and a media query, so the content and navigation adapt to mobile, tablet and desktop screens.</p>
+
+<h2>JavaScript Features</h2>
+<p>All JavaScript is found in <code>scripts/myScripts.js</code> folder.</p>
+
+<h3>Feature 1: Typing Effect</h3>
+<p>Types out and deletes some snippets of information about me in the hero section, one letter at a time, using <code>setTimeout</code>. The text updates without reloading the page. This is my dynamic feature.</p>
+
+<h3>Feature 2: Sliding Navbar Highlight</h3>
+<p>A highlight 'blob' slides behind the active navbar link. It moves when a link is clicked, follows the user as you scroll and repositions when the window is resized.</p>
+
+<h3>Feature 3: Auto-Closing Mobile Menu</h3>
+<p>On smaller screens, the navigation menu closes after a link is chosen, so it does not require a second click to hide and it doesn't cover the content.</p>
+
+<h3>Feature 4: Fade-In on Scroll</h3>
+<p>Content in each section below the hero fades and slides into view as the user reaches it, using an <code>IntersectionObserver</code>. I learnt about this feature during my internship.</p>
+
+<h3>Feature 5: Section Arrow</h3>
+<p>A bouncing arrow scrolls to the next section when clicked. At the bottom of the page it flips to point upwards and returns the user to the top.</p>
+
+<h3>Feature 6: Back to Top Button</h3>
+<p>Appears at the bottom right of the screen once the user has scrolled down beyond the first part of the website, and smoothly scrolls back to the top when clicked. Snaps the user back to the top of the page.</p>
+
+<h2>Accessibility Features</h2>
+
+<p>The site was tested on different screen sizes to ensure it could cope.</p>
+<p>Images are given appropriate ARIA labels for screen reader users.</p>
+<p>Colour was used appropriately to be easy to view.</p>
+
+<h2>Gestalt Laws</h2>
+<ul>
+  <li><strong>Proximity:</strong> I ensured each heading sits close to the content it is related to.</li>
+  <li><strong>Similarity:</strong> Buttons across the site use the same styling to maintain consistency.</li>
+  <li><strong>Common region:</strong> Cards group related modules and projects inside one boundary.</li>
+  <li><strong>Continuity:</strong> The CV timeline leads the eye from one role to the next.</li>
+  <li><strong>Figure and ground:</strong> Contact modal stands out from the background.</li>
+  <li><strong>Simplicity:</strong> Allowed for whitespace that provides visual breathing room.</li>
+</ul>
+</body>
+</html>
